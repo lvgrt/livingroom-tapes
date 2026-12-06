@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Livingroom Tapes — アンビエント音楽レーベル</title>
+<meta name="description" content="Livingroom Tapes は、さいたまの商店街の2階にある小さな部屋「Living Room」から生まれたアンビエント音楽レーベルです。部屋のための音楽を、カセットテープで。">
+<style>
+  :root {
+    --bg: #f7f2e9;
+    --bg-soft: #f1e9da;
+    --ink: #2e2118;
+    --ink-soft: #6b5a48;
+    --line: #d9cbb2;
+    --accent: #8a5a33;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho", "Noto Serif JP", Georgia, serif;
+    line-height: 2;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- header ---------- */
+  header {
+    padding: 96px 0 72px;
+    text-align: center;
+  }
+
+  header .en-small {
+    font-size: 12px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 28px;
+  }
+
+  header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    font-size: 42px;
+    letter-spacing: 0.08em;
+    line-height: 1.3;
+  }
+
+  header .tagline {
+    margin-top: 28px;
+    font-size: 15px;
+    color: var(--ink-soft);
+  }
+
+  nav {
+    margin-top: 48px;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 2px;
+  }
+
+  nav a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+
+  /* ---------- sections ---------- */
+  section {
+    padding: 64px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    font-size: 22px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  section .jp-sub {
+    font-size: 13px;
+    color: var(--ink-soft);
+    letter-spacing: 0.1em;
+    margin-bottom: 36px;
+  }
+
+  section p {
+    margin-bottom: 1.6em;
+    font-size: 15.5px;
+  }
+
+  section p:last-child { margin-bottom: 0; }
+
+  a { color: var(--accent); }
+
+  a:hover { text-decoration: none; }
+
+  /* ---------- releases ---------- */
+  .coming-soon {
+    background: var(--bg-soft);
+    border: 1px dashed var(--line);
+    padding: 48px 32px;
+    text-align: center;
+  }
+
+  .coming-soon .en {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .coming-soon p {
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin-bottom: 0;
+  }
+
+  /* ---------- link list ---------- */
+  .links {
+    list-style: none;
+  }
+
+  .links li {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .links li:last-child { border-bottom: none; }
+
+  .links .label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 4px;
+  }
+
+  .links a {
+    font-size: 16px;
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .links a:hover {
+    color: var(--ink);
+    border-bottom-color: var(--ink);
+  }
+
+  .links .note {
+    display: block;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    margin-top: 4px;
+  }
+
+  /* ---------- footer ---------- */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 56px 0 72px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+
+  footer .name {
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    color: var(--ink);
+  }
+
+  @media (max-width: 560px) {
+    header { padding: 64px 0 48px; }
+    header h1 { font-size: 32px; }
+    section { padding: 48px 0; }
+    nav { gap: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <p class="en-small">LVGRT — Independent Ambient Label</p>
+    <h1>Livingroom Tapes</h1>
+    <p class="tagline">部屋のための音楽を、カセットテープで。<br>
+    Music for rooms, on cassette.</p>
+    <p class="tagline">An independent label focusing on releasing the poetry,<br>
+    ambient sounds and melodies from the world.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#releases">Releases</a>
+      <a href="#shop">Shop</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="jp-sub">レーベルと、部屋について</p>
+    <p>
+      Livingroom Tapes は、栄町通り商店街にある小さな部屋「Living Room」から生まれた、アンビエント音楽のレーベルです。
+      Living Room は、喫茶店「Cafe Chatora」の2階にある、DIYの音楽と本のお店であり、プロジェクトスペース。
+      木曜の夜に、ひっそりと開いています。
+    </p>
+    <p>
+      お店なのかなんなのか。珍・プロジェクト準備室。
+      そんな場所で生まれた音を、部屋で過ごす時間のための音楽として、カセットテープに残していきます。
+      大きな音ではなく、部屋の空気にそっと混ざる音を。急がず、少しずつ。
+    </p>
+    <p>
+      Livingroom Tapes is the ambient label of Living Room — a small DIY music / book shop and project space
+      on the second floor above Cafe Chatora, open on Thursday nights.
+    </p>
+  </section>
+
+  <section id="releases">
+    <h2>Releases</h2>
+    <p class="jp-sub">リリース — Bandcamp で聴けます</p>
+    <ul class="links">
+      <li>
+        <span class="label">Yoonkee Kim (KR)</span>
+        <a href="https://livingroomtapes.bandcamp.com/album/yoonkee-kim-dreamy" target="_blank" rel="noopener">『Dreamy』</a>
+      </li>
+      <li>
+        <span class="label">Carl OG (IT/DE)</span>
+        <a href="https://livingroomtapes.bandcamp.com/album/babylon-in-grains-4" target="_blank" rel="noopener">Babylon In Grains</a>
+      </li>
+      <li>
+        <span class="label">URBAN OBSERVATIONAL STUDIES (JP)</span>
+        <a href="https://livingroomtapes.bandcamp.com/album/lost-in-consideration" target="_blank" rel="noopener">Lost in Consideration</a>
+      </li>
+      <li>
+        <span class="label">Sajion (JP)</span>
+        <a href="https://livingroomtapes.bandcamp.com/album/timeless-tree" target="_blank" rel="noopener">Timeless Tree</a>
+      </li>
+      <li>
+        <span class="label">MInuma (JP)</span>
+        <a href="https://livingroomtapes.bandcamp.com/album/son-of-the-mountain-demo" target="_blank" rel="noopener">Son of the Mountain (demo)</a>
+      </li>
+      <li>
+        <span class="label">Strange Ordinary Necessities (HK)</span>
+        <a href="https://livingroomtapes.bandcamp.com/album/ocean-pacific" target="_blank" rel="noopener">Ocean Pacific</a>
+      </li>
+      <li>
+        <span class="label">Skmtt (JP)</span>
+        <a href="https://livingroomtapes.bandcamp.com/album/tokyo-koen-spring-edition" target="_blank" rel="noopener">Tokyo Koen Spring Edition</a>
+      </li>
+      <li>
+        <span class="label">Living Room SON &amp; Nukumori Eugene (HK/JP)</span>
+        <a href="https://livingroomtapes.bandcamp.com/album/strange-ordinary-1-living-room" target="_blank" rel="noopener">Strange Ordinary #1</a>
+      </li>
+      <li>
+        <span class="label">EEUUGGNN (HK/JP)</span>
+        <a href="https://livingroomtapes.bandcamp.com/album/music-for-hong-kong-suburbia-exhibition" target="_blank" rel="noopener">Music for "HONG KONG SUBURBIA" exhibition</a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="shop">
+    <h2>Shop</h2>
+    <p class="jp-sub">通販</p>
+    <p>
+      レーベルの音源は Bandcamp で聴く・購入できます。
+      Living Room のオンラインショップ（BASE）では、お店のアイテムを取り扱っています。
+    </p>
+    <ul class="links">
+      <li>
+        <span class="label">Bandcamp</span>
+        <a href="https://livingroomtapes.bandcamp.com" target="_blank" rel="noopener">livingroomtapes.bandcamp.com</a>
+        <span class="note">Livingroom Tapes の音源はこちら</span>
+      </li>
+      <li>
+        <span class="label">Online Shop</span>
+        <a href="http://nandaka.base.shop" target="_blank" rel="noopener">nandaka.base.shop</a>
+        <span class="note">Living Room の BASE ショップ</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="jp-sub">お問い合わせ</p>
+    <p>
+      イベントやコラボレーションのご相談は、Instagram の DM からお気軽にどうぞ。
+      Livingroom Tapes はデモを受け付けています — 送付のご相談も Eugene まで。
+    </p>
+    <ul class="links">
+      <li>
+        <span class="label">The Label</span>
+        <a href="https://www.instagram.com/livingroom.tapes/" target="_blank" rel="noopener">@livingroom.tapes</a>
+        <span class="note">Livingroom Tapes の Instagram</span>
+      </li>
+      <li>
+        <span class="label">Enquiries — Demos / Events / Collaborations</span>
+        <a href="https://www.instagram.com/nukumori_eugene/" target="_blank" rel="noopener">@nukumori_eugene</a>
+        <span class="note">デモ・イベント・コラボレーションのご相談はこちらへ</span>
+      </li>
+      <li>
+        <span class="label">The Room</span>
+        <a href="https://www.instagram.com/livingroom_space/" target="_blank" rel="noopener">@livingroom_space</a>
+        <span class="note">Living Room（お店）の Instagram</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <p class="name">Livingroom Tapes</p>
+    <p>Living Room — 栄町通り商店街、Cafe Chatora 2F<br>
+    木曜の夜に開いています。</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
