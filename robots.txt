@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lvgrt.github.io/livingroom-tapes/sitemap.xml
